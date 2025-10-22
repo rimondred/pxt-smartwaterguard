@@ -1,0 +1,68 @@
+{
+    "name": "pxt-smartwaterguard",
+    "version": "1.0.0",
+    "description": "Extension de détection intelligente de gaspillage d'eau avec IA embarquée pour micro:bit v2",
+    "license": "MIT",
+    "author": "SmartWaterGuard Team",
+    "homepage": "https://github.com/rimondred/pxt-smartwaterguard",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*"
+    },
+    "files": [
+        "README.md",
+        "custom.ts",
+        "enums.ts",
+        "_locales/fr/pxt-smartwaterguard-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "targetVersions": {
+        "target": "5.0.12",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj",
+    "yotta": {
+        "config": {
+            "microbit-dal": {
+                "bluetooth": {
+                    "enabled": 0
+                }
+            }
+        }
+    },
+    "installedVersion": "workspace:*",
+    "card": {
+        "name": "SmartWaterGuard",
+        "description": "Détection intelligente de gaspillage d'eau avec IA embarquée",
+        "imageUrl": "https://raw.githubusercontent.com/rimondred/pxt-smartwaterguard/main/icon.png",
+        "url": "https://github.com/rimondred/pxt-smartwaterguard",
+        "label": "IoT Éducatif",
+        "labelClass": "blue ribbon large"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rimondred/pxt-smartwaterguard.git"
+    },
+    "bugs": {
+        "url": "https://github.com/rimondred/pxt-smartwaterguard/issues"
+    },
+    "keywords": [
+        "microbit",
+        "makecode",
+        "extension",
+        "water",
+        "IoT",
+        "AI",
+        "education",
+        "smartwater",
+        "leak detection",
+        "conservation"
+    ]
+}
